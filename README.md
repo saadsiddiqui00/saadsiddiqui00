@@ -1,7 +1,7 @@
 # Muhammad Saad Saeed
 
-Junior Web Developer | React, JavaScript, HTML, CSS  
-M.Sc. Media Engineering Student at TU Ilmenau, Germany
+M.Sc. Media Engineering Student | Frontend Development & IT Support
+Computer Science graduate with experience using SAP ERP in procurement operations and hands-on experience in frontend development using React, JavaScript, HTML and CSS.
 
 
 ## 🛠 Skills
